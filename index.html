@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Ícone da aba -->
+  <link rel="icon" href="imagens/st_logo.png" type="image/png">
+
+  <style>
+    body {
+      background-color: #1b1b1b;
+      color: #f5f5f5;
+    }
+    h1, h2 {
+      font-family: 'Georgia', serif;
+    }
+    a img {
+      transition: transform 0.3s;
+    }
+    a img:hover {
+      transform: scale(1.1);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 15px;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container py-4">
+    <h1 class="text-center text-danger mb-4">Stranger Things</h1>
+
+    <!-- FOTO DO ELENCO COMPLETO -->
+    <div class="text-center mb-4">
+      <img src="https://s2-gshow.glbimg.com/Sfj4Mi8ARRnh9XEkw3scBjeZJbg=/0x0:1080x1290/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2022/B/y/wMXPWBTDaNhR1ufLABdg/veja-como-esta-o-elenco-de-stranger-things.jpg" alt="Elenco completo de Stranger Things" class="img-fluid rounded shadow" style="max-width:100%; border: 3px solid #d32f2f;">
+    </div>
+
+    <!-- FOTO PRINCIPAL -->
+    <div class="text-center">
+      <img src="imagens/strangerthings_elenco.jpg" alt="Elenco de Stranger Things" class="img-fluid rounded shadow" style="max-width:350px;">
+    </div>
+
+    <section class="mt-4">
+      <h2>Sobre a série</h2>
+      <p>
+        <strong>Stranger Things</strong> é uma série de ficção científica e suspense criada pelos irmãos Duffer. 
+        A história se passa na cidade fictícia de Hawkins, nos Estados Unidos, durante a década de 1980, 
+        e acompanha um grupo de amigos que precisa enfrentar criaturas assustadoras e segredos do governo 
+        após o desaparecimento de um garoto chamado Will Byers.
+      </p>
+      <p>
+        A série mistura aventura, amizade, emoção e mistério, com uma forte inspiração nos filmes e músicas dos anos 80, 
+        conquistando fãs no mundo todo.
+      </p>
+    </section>
+
+    <section class="mt-4">
+      <h2>Links sobre Stranger Things</h2>
+      <ul class="list-unstyled d-flex justify-content-center gap-3 flex-wrap">
+        <li>
+          <a href="https://www.netflix.com/br/title/80057281" target="_blank">
+            <img src="data:image/png;base64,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" alt="Netflix" width="50">
+          </a>
+        </li>
+        <li>
+          <a href="https://pt.wikipedia.org/wiki/Stranger_Things" target="_blank">
+            <img src="data:image/jpeg;base64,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" alt="Wikipedia" width="50">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/strangerthingstv/" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" width="50">
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="mt-4">
+      <h2>O que eu gosto na série e por quê</h2>
+      <table class="table table-bordered table-dark text-center align-middle">
+        <thead>
+          <tr>
+            <th>Elemento</th>
+            <th>Motivo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Personagens</td>
+            <td>São carismáticos e mostram a importância da amizade e da coragem.</td>
+          </tr>
+          <tr>
+            <td>Trilha sonora</td>
+            <td>As músicas dos anos 80 criam uma atmosfera nostálgica e envolvente.</td>
+          </tr>
+          <tr>
+            <td>Suspense</td>
+            <td>As cenas de mistério e o Mundo Invertido deixam a série cheia de emoção.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="mt-4">
+      <h2>Por que escolhi falar sobre Stranger Things</h2>
+      <p>
+        Escolhi falar sobre <strong>Stranger Things</strong> porque é uma série que me chama muita atenção pela sua história envolvente e pelos personagens marcantes.
+      </p>
+      <p>
+        Gosto dela porque mistura suspense, emoção e amizade, mostrando o valor da união e da coragem.
+      </p>
+      <p>
+        Além disso, a série tem uma estética dos anos 80 que a torna diferente e muito interessante.
+      </p>
+    </section>
+
+    <footer class="text-center mt-5">
+      <p>&copy; 2025 - Página feita por <span class="text-danger">Laura Beatriz Ribeiro da Cruz</span></p>
+    </footer>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+    
